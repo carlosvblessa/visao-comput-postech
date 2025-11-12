@@ -1,0 +1,5 @@
+matplotlib
+numpy
+opencv-python
+jupyter_client
+jupyter_core
